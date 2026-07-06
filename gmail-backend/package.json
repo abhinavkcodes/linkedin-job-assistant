@@ -1,0 +1,14 @@
+{
+  "name": "gmail-application-backend",
+  "version": "1.0.0",
+  "description": "Sends job application emails via Gmail API with resume attachment",
+  "main": "server.js",
+  "scripts": {
+    "auth": "node auth-setup.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1"
+  }
+}
